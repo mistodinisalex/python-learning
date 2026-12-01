@@ -1,2 +1,5 @@
-nume = input("Cum te cheama?")
-print(f"Salut, {nume}! Azi incepe drumul.")
+nume = input("What is your name?").strip().title()
+
+print(f"Hello, {nume}! Today we go!")
+
+
